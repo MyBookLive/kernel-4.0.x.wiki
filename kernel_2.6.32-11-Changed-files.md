@@ -2,7 +2,8 @@
 ls -lRt >modified.txt
 cat modified.txt | grep -v "Apr 20  2010" > filtered.txt 
 cat filtered.txt | grep -v "drwxr-xr-x " > filtered.txt
-
+```
+```
 .:
 total 460
 -rw-rw-r--  1 user user      0 Feb 19 07:20 modified.txt
