@@ -1,3 +1,4 @@
+```
 ls -lRt >modified.txt
 cat modified.txt | grep -v "Apr 20  2010" > filtered.txt 
 cat filtered.txt | grep -v "drwxr-xr-x " > filtered.txt
@@ -226,3 +227,4 @@ total 2928
 -rw-r--r-- 1 user user    168 Jan 12  2012 Kconfig.exit
 -rw-r--r-- 1 user user   4711 Jan 12  2012 ksysfs.c
 -rw-r--r-- 1 user user   4863 Jan 12  2012 Makefile
+```
